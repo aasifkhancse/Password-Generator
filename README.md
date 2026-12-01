@@ -45,7 +45,7 @@ g++ main.cpp -o password-generator
 ```
 4. Run the Program
 
-Windows:
+Windows: 
 ```
 password-generator.exe
 ```
