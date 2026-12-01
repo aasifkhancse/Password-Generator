@@ -24,7 +24,7 @@ A simple and interactive Password Generator built using C++. This project allows
 
 📂 Project Structure
 ```
-password-generator/
+Password-Generator/
 │
 ├── main.cpp
 └── README.md
@@ -33,11 +33,11 @@ password-generator/
 
 1. Clone the Repository
 ```
-git clone https://github.com/aasifkhancse/password-generator.git
+git clone https://github.com/aasifkhancse/Password-Generator.git
 ```
 2. Navigate to the Project Directory
 ```
-cd password-generator
+cd Password-Generator
 ```
 3. Compile the Code
 ```
