@@ -1,79 +1,156 @@
-🔐 Password Generator (C++)
 
-A simple and interactive Password Generator built using C++. This project allows users to generate random passwords by selecting different combinations of uppercase letters, lowercase letters, numbers, and special symbols.
+# 🔐 Password Generator | C++
 
-🚀 Features
+A console-based **Password Generator** developed using C++. This application generates randomized passwords based on user-defined length and character combinations. Users can customize password generation by selecting uppercase letters, lowercase letters, numeric digits, and special symbols from 15 predefined character combination options.
 
-- Generate random passwords of custom length.
-- 15 different character combination options.
-- Uppercase letters (A–Z).
-- Lowercase letters (a–z).
-- Numbers (0–9).
-- Special symbols.
-- Generate multiple passwords without restarting the program.
-- Simple menu-driven console interface.
+---
 
-🛠️ Technologies Used
+## 📌 Project Overview
 
-- Language: C++
-- Libraries:
-  - "iostream"
-  - "cstdlib"
-  - "ctime"
-  - "string"
+The Password Generator is a C++ application designed to generate customizable random passwords through an interactive menu-driven interface.
 
-📂 Project Structure
-```
+The application allows users to specify the desired password length and select the character categories to be included in the generated password.
+
+It demonstrates practical implementation of C++ programming concepts, including functions, loops, arrays, conditional statements, random number generation, and string manipulation.
+
+---
+
+## ✨ Key Features
+
+- **Custom Password Length:** Generate passwords according to the user's specified length.
+- **Random Password Generation:** Creates randomized password combinations.
+- **15 Character Combinations:** Provides multiple predefined character selection options.
+- **Uppercase Letters:** Supports characters from A to Z.
+- **Lowercase Letters:** Supports characters from a to z.
+- **Numeric Characters:** Includes digits from 0 to 9.
+- **Special Symbols:** Supports special characters for password generation.
+- **Multiple Password Generation:** Generate additional passwords without restarting the application.
+- **Interactive Interface:** Provides a simple menu-driven console interface.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| C++ | Core application development |
+| iostream | Standard input and output operations |
+| cstdlib | Random number generation utilities |
+| ctime | Time-based random number initialization |
+| string | Password storage and manipulation |
+| Functions | Modular programming |
+| Loops | Repetitive execution |
+| Switch Statements | Menu selection and option handling |
+| Arrays | Character collection management |
+| Conditional Statements | Decision-making and validation |
+
+---
+
+## 📂 Project Structure
+
+```text
 Password-Generator/
 │
-├── main.cpp
-└── README.md
+├── LICENSE
+├── README.md
+└── main.cpp
 ```
-⚙️ How to Run
 
-1. Clone the Repository
-```
+### File Description
+
+| File Name | Description |
+|---|---|
+| main.cpp | Main C++ source file containing password generation logic and application functionality. |
+| README.md | Project documentation, setup instructions, and usage guidelines. |
+| LICENSE | Contains the MIT License terms and conditions. |
+
+---
+
+## ⚙️ Installation and Setup
+
+Follow these steps to download, compile, and execute the application.
+
+### Step 1: Clone the Repository
+
+```bash
 git clone https://github.com/aasifkhancse/Password-Generator.git
 ```
-2. Navigate to the Project Directory
-```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
 cd Password-Generator
 ```
-3. Compile the Code
-```
+
+### Step 3: Compile the Source Code
+
+Make sure the G++ compiler is installed on your system.
+
+```bash
 g++ main.cpp -o password-generator
 ```
-4. Run the Program
 
-Windows: 
-```
+### Step 4: Execute the Application
+
+**Windows**
+
+```bash
 password-generator.exe
 ```
-Linux / macOS:
-```
+
+**Linux / macOS**
+
+```bash
 ./password-generator
 ```
-📋 Available Options
-```
-Option| Password Characters
-1| Numbers
-2| Small Letters
-3| Capital Letters
-4| Symbols
-5| Capital Letters + Numbers
-6| Small Letters + Numbers
-7| Capital Letters + Symbols
-8| Small Letters + Symbols
-9| Symbols + Numbers
-10| Capital + Small Letters
-11| Capital + Small Letters + Numbers
-12| Capital + Small Letters + Symbols
-13| Small Letters + Symbols + Numbers
-14| Capital Letters + Symbols + Numbers
-15| Capital + Small Letters + Symbols + Numbers
-```
-💻 Example Output
-```
+
+---
+
+## 📋 Available Character Options
+
+The application provides 15 predefined character combinations for password generation.
+
+| Option | Character Combination |
+|---|---|
+| 1 | Numbers |
+| 2 | Lowercase Letters |
+| 3 | Uppercase Letters |
+| 4 | Special Symbols |
+| 5 | Uppercase Letters + Numbers |
+| 6 | Lowercase Letters + Numbers |
+| 7 | Uppercase Letters + Symbols |
+| 8 | Lowercase Letters + Symbols |
+| 9 | Symbols + Numbers |
+| 10 | Uppercase + Lowercase Letters |
+| 11 | Uppercase + Lowercase Letters + Numbers |
+| 12 | Uppercase + Lowercase Letters + Symbols |
+| 13 | Lowercase Letters + Symbols + Numbers |
+| 14 | Uppercase Letters + Symbols + Numbers |
+| 15 | Uppercase + Lowercase Letters + Symbols + Numbers |
+
+---
+
+## 🔄 Application Workflow
+
+1. Launch the Password Generator application.
+2. Enter the desired password length.
+3. Select one of the 15 available character combinations.
+4. The application identifies the selected character categories.
+5. A random password is generated using the selected character collection.
+6. The generated password is displayed on the console.
+7. Choose whether to generate another password or exit the application.
+
+---
+
+## 💻 Sample Output
+
+The following example illustrates password generation using all available character categories.
+
+```text
+========================================
+          PASSWORD GENERATOR
+========================================
+
 Enter The Password Character: 12
 
 1. NUMBER
@@ -85,40 +162,94 @@ Enter The Password Character: 12
 
 Enter Your Choice: 15
 
-Your password is: A7#mP2$xK9!q
+Your Password Is: A7#mP2$xK9!q
 
 Continue? (y/n):
-
-Example password is illustrative; actual output will be randomly generated.
 ```
-📚 Concepts Practiced
 
-This project helped me practice:
+**Note:** The example password is illustrative. Actual passwords are generated randomly based on the selected length and character combination.
 
-- C++ functions
-- Loops ("while" and "for")
-- Switch statements
-- Arrays
-- Random number generation
-- Conditional statements
-- String manipulation
-- User input and output
+---
 
-🔮 Future Improvements
+## 📚 C++ Programming Concepts Implemented
 
-- Use a cryptographically secure random number generator.
+This project demonstrates the practical implementation of the following C++ programming concepts.
+
+| S.No. | Programming Concept | Application |
+|---|---|---|
+| 1 | Variables and Data Types | Stores password length and user selections. |
+| 2 | Functions | Organizes password generation functionality. |
+| 3 | While Loop | Supports repeated password generation. |
+| 4 | For Loop | Iterates through password characters. |
+| 5 | Switch Statements | Handles 15 character combination options. |
+| 6 | Arrays | Manages available character collections. |
+| 7 | Random Number Generation | Generates randomized password characters. |
+| 8 | Conditional Statements | Handles selection and decision-making logic. |
+| 9 | String Manipulation | Constructs and stores generated passwords. |
+| 10 | User Input and Output | Interacts with users through the console. |
+
+---
+
+## 🎯 Project Objectives
+
+The primary objective of this project is to develop a customizable password generation application while strengthening fundamental C++ programming skills.
+
+This project provides practical experience in:
+
+- Implementing random password generation.
+- Working with character sets and strings.
+- Developing menu-driven applications.
+- Using functions for modular programming.
+- Applying loops and conditional statements.
+- Handling user input and selections.
+- Managing different character combinations.
+
+---
+
+## 🚀 Future Enhancements
+
+The following improvements can be considered for future development:
+
+- Implement a cryptographically secure random number generator.
 - Ensure every selected character category appears at least once.
-- Add password strength evaluation.
-- Add an option to copy passwords to the clipboard.
+- Introduce password strength evaluation.
+- Add clipboard integration for copying generated passwords.
+- Implement password history functionality.
+- Add customizable character exclusion options.
+- Develop a graphical user interface (GUI).
+- Introduce advanced password generation settings.
 
-👨‍💻 Author
+---
 
-Aasif Khan
+## 👨‍💻 Author
 
-GitHub:
+**Aasif Khan**
 
-```
-https://github.com/aasifkhancse
-```
+| Profile | Details |
+|---|---|
+| Name | Aasif Khan |
+| GitHub | [@aasifkhancse](https://github.com/aasifkhancse) |
+| Repository | [Password-Generator](https://github.com/aasifkhancse/Password-Generator) |
+| Programming Language | C++ |
 
-⭐ If you find this project useful, consider giving it a star!
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this project according to the license terms.
+
+---
+
+## ⭐ Support
+
+If you find this project useful, consider giving the repository a ⭐ Star on GitHub.
+
+Your feedback and support are appreciated!
+
+---
+
+**Developed using C++.**
+
+*Thank you for visiting this repository!*
